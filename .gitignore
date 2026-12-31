@@ -1,0 +1,7 @@
+/target/
+__pycache__/
+.env
+.env.*
+*.swp
+.DS_Store
+/local/

@@ -1,0 +1,42 @@
+name: 버그 신고
+description: SDK가 예상과 다르게 동작할 때 알려 주세요.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        보안 문제는 [SECURITY.md](https://github.com/Yon-Fandorin/kiwoom-rest-rs/blob/main/SECURITY.md)에 따라 비공개로 신고해 주세요.
+        코드와 로그에서 앱 키, 앱 시크릿, 토큰 등 비밀값과 계좌번호를 지워 주세요.
+  - type: input
+    id: version
+    attributes:
+      label: 크레이트와 버전
+      placeholder: kiwoom-client 0.1.0
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: 운영체제와 Rust 버전
+      placeholder: macOS 15, rustc 1.101.0
+    validations:
+      required: true
+  - type: input
+    id: api
+    attributes:
+      label: API ID와 return_code (선택)
+  - type: textarea
+    id: problem
+    attributes:
+      label: 실제 결과와 기대한 결과
+      description: 어떤 동작을 기대했고 실제로는 어떤 일이 일어났는지 적어 주세요.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: 재현 코드
+      description: 문제를 재현할 수 있는 최소한의 코드를 적어 주세요.
+      render: rust
+    validations:
+      required: true

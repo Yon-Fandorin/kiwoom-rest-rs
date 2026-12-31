@@ -1,0 +1,22 @@
+[package]
+name = "kiwoom-domain"
+description = "Typed request, response and realtime contracts for the public Kiwoom APIs."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+keywords.workspace = true
+categories.workspace = true
+readme = "README.md"
+exclude = ["/api-inventory.json", "/src/**/tests.rs"]
+
+[dependencies]
+chrono.workspace = true
+kiwoom-core.workspace = true
+rust_decimal.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+
+[lints]
+workspace = true

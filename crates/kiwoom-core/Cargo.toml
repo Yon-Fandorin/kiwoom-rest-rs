@@ -1,0 +1,19 @@
+[package]
+name = "kiwoom-core"
+description = "Shared values and errors for the unofficial Kiwoom REST and WebSocket SDK."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+keywords.workspace = true
+categories.workspace = true
+readme = "README.md"
+
+[dependencies]
+serde.workspace = true
+serde_json.workspace = true
+thiserror.workspace = true
+
+[lints]
+workspace = true

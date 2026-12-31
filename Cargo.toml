@@ -1,0 +1,66 @@
+[workspace]
+members = ["crates/kiwoom-core", "crates/kiwoom-domain", "crates/kiwoom-client"]
+resolver = "3"
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.101"
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/Yon-Fandorin/kiwoom-rest-rs"
+keywords = ["kiwoom", "stocks", "rest", "websocket"]
+categories = ["api-bindings"]
+
+[workspace.dependencies]
+async-trait = "0.1.89"
+chrono = { version = "0.4.45", features = ["serde"] }
+kelson-http-client = { version = "0.1.0", default-features = false, features = ["rustls"] }
+kelson-time = "0.1.0"
+kelson-websocket = { version = "0.1.0", features = ["rustls"] }
+kiwoom-core = { path = "crates/kiwoom-core", version = "0.1.0" }
+kiwoom-domain = { path = "crates/kiwoom-domain", version = "0.1.0" }
+rust_decimal = { version = "1.41.0", features = ["serde-str"] }
+rustls = { version = "0.23.49", default-features = false, features = ["ring", "std", "tls12"] }
+serde = { version = "1.0.230", features = ["derive"] }
+serde_json = { version = "1.0.157", features = ["arbitrary_precision"] }
+thiserror = "2.0.27"
+tokio = { version = "1.55.1", features = ["io-util", "macros", "net", "sync", "time"] }
+
+# 각 crate는 `[lints] workspace = true`로 적용
+[workspace.lints.rust]
+unsafe_code = "forbid"
+missing_debug_implementations = "warn"
+rust_2018_idioms = { level = "warn", priority = -1 }
+unused_must_use = "deny"
+unused_imports = "deny"
+unused_qualifications = "deny"
+unused_variables = "warn"
+unused_mut = "deny"
+unused_assignments = "deny"
+unused_unsafe = "deny"
+unused_attributes = "deny"
+unreachable_code = "deny"
+unreachable_patterns = "deny"
+unexpected_cfgs = "deny"
+
+[workspace.lints.clippy]
+absolute_paths = "deny"
+dbg_macro = "deny"
+redundant_pub_crate = "deny"
+todo = "deny"
+unimplemented = "deny"
+wildcard_imports = "deny"
+# SDK에서 호출자 프로세스 중단과 터미널 출력 금지
+# 테스트 예외는 clippy.toml에서 설정
+unwrap_used = "deny"
+expect_used = "warn"
+panic = "warn"
+print_stdout = "deny"
+print_stderr = "deny"
+missing_errors_doc = "warn"
+missing_panics_doc = "warn"
+
+[workspace.lints.rustdoc]
+broken_intra_doc_links = "deny"
+private_intra_doc_links = "deny"
+missing_crate_level_docs = "warn"

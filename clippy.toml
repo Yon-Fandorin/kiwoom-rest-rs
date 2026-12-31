@@ -1,0 +1,6 @@
+absolute-paths-max-segments = 2
+
+# 라이브러리 위생 lint(Cargo.toml 참고)는 테스트에 적용하지 않음
+allow-unwrap-in-tests = true
+allow-expect-in-tests = true
+allow-panic-in-tests = true

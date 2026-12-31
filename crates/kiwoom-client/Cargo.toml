@@ -1,0 +1,34 @@
+[package]
+name = "kiwoom-client"
+description = "Unofficial Rust client for the public Kiwoom REST and WebSocket APIs."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+keywords.workspace = true
+categories = ["api-bindings", "finance"]
+readme = "README.md"
+exclude = ["/tests/", "/src/**/tests/", "/src/**/tests.rs", "/src/runtime/tls/fixtures/"]
+
+[dependencies]
+async-trait.workspace = true
+chrono.workspace = true
+kelson-http-client.workspace = true
+kelson-time.workspace = true
+kelson-websocket.workspace = true
+kiwoom-core.workspace = true
+kiwoom-domain.workspace = true
+rustls.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+tokio.workspace = true
+webpki-roots = "1.0.9"
+
+[lints]
+workspace = true
+
+[dev-dependencies]
+kelson-time = { workspace = true, features = ["testkit"] }
+tokio = { workspace = true, features = ["rt", "test-util"] }
+tokio-rustls = { version = "0.26.6", default-features = false, features = ["ring", "tls12"] }

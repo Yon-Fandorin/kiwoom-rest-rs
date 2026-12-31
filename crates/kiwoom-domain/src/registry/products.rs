@@ -1,0 +1,33 @@
+//! 상품 조회 API의 식별자와 정확한 HTTP 경로 목록
+
+/// 상품 조회 API의 식별자와 정확한 HTTP 경로
+pub const CONTRACTS: &[(&str, &str)] = &[
+    ("ka10048", "/api/dostk/elw"),
+    ("ka10050", "/api/dostk/elw"),
+    ("ka30001", "/api/dostk/elw"),
+    ("ka30002", "/api/dostk/elw"),
+    ("ka30003", "/api/dostk/elw"),
+    ("ka30004", "/api/dostk/elw"),
+    ("ka30005", "/api/dostk/elw"),
+    ("ka30009", "/api/dostk/elw"),
+    ("ka30010", "/api/dostk/elw"),
+    ("ka30011", "/api/dostk/elw"),
+    ("ka30012", "/api/dostk/elw"),
+    ("ka40001", "/api/dostk/etf"),
+    ("ka40002", "/api/dostk/etf"),
+    ("ka40003", "/api/dostk/etf"),
+    ("ka40004", "/api/dostk/etf"),
+    ("ka40006", "/api/dostk/etf"),
+    ("ka40007", "/api/dostk/etf"),
+    ("ka40008", "/api/dostk/etf"),
+    ("ka40009", "/api/dostk/etf"),
+    ("ka40010", "/api/dostk/etf"),
+    ("ka06550", "/api/dostk/thme"),
+    ("ka10106", "/api/dostk/thme"),
+    ("ka10107", "/api/dostk/thme"),
+    ("ka90001", "/api/dostk/thme"),
+    ("ka90002", "/api/dostk/thme"),
+    ("usa24300", "/api/us/invtinfo"),
+    ("ust31300", "/api/us/exchange"),
+    ("ust31301", "/api/us/exchange"),
+];
